@@ -27,4 +27,4 @@ Venha conhecer meu perfil no GitHub!
 
 ## Como me contactar ☎️
 [![Gmail](https://img.shields.io/badge/Gmail-FF0000?style=flat-square&logo=gmail&logoColor=white)](mailto:heitorti2006@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-filgueira-lins-de-oliveira-927208431/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-filgueira-lins-de-oliveira/)
