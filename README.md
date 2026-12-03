@@ -1,11 +1,12 @@
 ## Hello World 👋
 <img src="https://img.shields.io/static/v1?label=Overview&message=Heitor&color=f8efd4&style=for-the-badge&logo=GitHub" alt="Static GitHub">
+
 ```python
 print("Olá, mundo!")
 ```
 
 <p align="center">
-  <img src="./assets/pc.jpg" alt="Banner do perfil" width="600">
+  <img src="pc.jpg" alt="Banner do perfil" width="600">
 </p>
 
 Me chamo Heitor Filgueira, estou no 1º período de Ciências da Computação. Desde novo sou apaixonado por tecnologia, meu sonho é me tornar um Dev Fullstack e poder ajudar a solucionar problemas no mundo todo!
