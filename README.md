@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hello World 👋
+<img src="https://img.shields.io/static/v1?label=Overview&message=Heitor&color=f8efd4&style=for-the-badge&logo=GitHub" alt="Static GitHub">
 
-<!--
-**heitorfilgueira/heitorfilgueira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me chamo Heitor Filgueira, estou no 1º período de Ciências da Computação. Desde novo sou apaixonado por tecnologia, meu sonho é me tornar um Dev Fullstack e poder ajudar a solucionar problemas no mundo todo!
+Venha conhecer meu perfil no GitHub!
 
-Here are some ideas to get you started:
+## O que estou aprendendo 💼
+<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics javascript/javascript.png" alt="Javascript"/></code>
+<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics html/html.png" alt="HTML5"/></code>
+<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" alt="CSS"/></code>
+<code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python"/></code>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Como me contactar ☎️
+[![Gmail](https://img.shields.io/badge/Gmail-FF0000?style=flat-square&logo=gmail&logoColor=white)](mailto:heitorti2006@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/heitor-filgueira-lins-de-oliveira-927208431/)
